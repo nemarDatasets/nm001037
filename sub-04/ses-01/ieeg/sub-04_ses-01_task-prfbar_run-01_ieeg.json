@@ -1,0 +1,14 @@
+{
+  "TaskName": "prfbar",
+  "SamplingFrequency": 1525.88,
+  "PowerLineFrequency": 60.0,
+  "SoftwareFilters": "n/a",
+  "iEEGReference": "common average",
+  "RecordingDuration": 96.196293,
+  "RecordingType": "continuous",
+  "EEGChannelCount": 0,
+  "ECOGChannelCount": 1,
+  "SEEGChannelCount": 0,
+  "DBSChannelCount": 0,
+  "MiscChannelCount": 0
+}

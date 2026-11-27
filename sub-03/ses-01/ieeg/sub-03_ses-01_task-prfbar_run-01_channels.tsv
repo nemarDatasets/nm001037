@@ -1,0 +1,3 @@
+name	type	units	low_cutoff	high_cutoff	sampling_frequency	status	status_description
+site3	ECOG	uV	n/a	n/a	3051.76	good	n/a
+site5	ECOG	uV	n/a	n/a	3051.76	good	n/a

@@ -1,0 +1,5 @@
+{
+  "iEEGCoordinateSystem": "Other",
+  "iEEGCoordinateUnits": "mm",
+  "iEEGCoordinateSystemDescription": "Individual FreeSurfer surface RAS coordinates (T1-weighted MRI, s1..s4/ele_xyz.mat)"
+}

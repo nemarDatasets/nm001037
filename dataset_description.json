@@ -1,0 +1,24 @@
+{
+  "Name": "Linking Electrical Stimulation of Human Primary Visual Cortex, Size of Affected Cortical Area, Neuronal Responses, and Subjective Experience",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Original Dataset Authors (see SourceDatasets)"
+  ],
+  "HowToAcknowledge": "Cite Winawer J, Parvizi J (2016). Linking Electrical Stimulation of Human Primary Visual Cortex, Size of Affected Cortical Area, Neuronal Responses, and Subjective Experience. Neuron 92(6):1213-1219, doi:10.1016/j.neuron.2016.11.008.",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.neuron.2016.11.008",
+    "https://osf.io/pz42u/"
+  ],
+  "Version": "1.0.0",
+  "EthicsApprovals": [
+    "Patients signed informed consent for participation in our study, which was approved by the Stanford University Institutional Review Board. (pmc_html:PMC5182175 (doi:10.1016/j.neuron.2016.11.008))"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://osf.io/pz42u/",
+      "DOI": "doi:10.17605/osf.io/pz42u"
+    }
+  ]
+}
