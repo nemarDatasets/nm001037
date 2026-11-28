@@ -2,9 +2,9 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Linking Electrical Stimulation of Human Primary Visual Cortex, Size of Affected Cortical Area, Neuronal Responses, and Subjective Experience",
-  "description": "Intracranial EEG (iEEG) recordings from human patients, collected to link electrical stimulation of primary visual cortex (V1) with the size of the affected cortical area, neuronal responses, and subjective visual experience (phosphenes). The dataset is BIDS-formatted and derived from the original OSF deposit accompanying the Neuron publication by Winawer and Parvizi (2016). Patients provided informed consent, and the study was approved by the Stanford University Institutional Review Board.",
+  "description": "Electrocorticography recordings from visual-cortex electrodes of four patients during population receptive field (pRF) visual field mapping, accompanying a study linking electrical stimulation of human primary visual cortex, the size of the affected cortical area, neuronal responses, and subjective experience. The data are derived: common-average re-referenced, epoched signals from the original authors, converted to BrainVision format with BIDS sidecars and electrode positions.",
   "license": "CC-BY-4.0",
-  "dataset_type": "raw",
+  "dataset_type": "derivative",
   "authors": {
     "Original Dataset Authors (see SourceDatasets)": {},
     "Jonathan Winawer": {
@@ -21,31 +21,22 @@
   },
   "keywords": [
     {
-      "term": "iEEG"
+      "term": "electrocorticography"
     },
     {
-      "term": "intracranial EEG"
+      "term": "ECoG"
+    },
+    {
+      "term": "primary visual cortex"
+    },
+    {
+      "term": "population receptive field mapping"
     },
     {
       "term": "electrical stimulation"
     },
     {
-      "term": "Primary Visual Cortex",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "V1"
-    },
-    {
       "term": "phosphenes"
-    },
-    {
-      "term": "Visual Perception",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -86,5 +77,6 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "cc3a80299d73a303dd8609a1142374721597a4ff415ac9b81323c455a496aa71"
+  "methods_description": "Signals were recorded with a 128-channel Tucker Davis Technologies system and re-referenced off-line to the common average, excluding channels with large artifacts or epileptic activity. They were then cut into epochs. For this release, each run's epochs were written back to back in BrainVision format without filtering or resampling.",
+  "source_hash": "bbf41279c462f3d9098ed1986ae20830b386608f514c53c4e6fa566a42d6950f"
 }
