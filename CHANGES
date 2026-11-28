@@ -3,3 +3,4 @@
   - 2026-11-28: DatasetType set to derivative with GeneratedBy: the source data are common-average re-referenced epochs.
   - 2026-11-28: RecordingType corrected from continuous to epoched with EpochLength (13 sidecars); Manufacturer from the paper.
   - 2026-11-28: README rewritten from the source record and paper.
+  - 2026-11-28: RecordingType corrected from continuous to epoched with EpochLength (0 sidecars); Manufacturer from the paper.
