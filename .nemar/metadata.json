@@ -1,9 +1,53 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "Linking Electrical Stimulation of Human Primary Visual Cortex, Size of Affected Cortical Area, Neuronal Responses, and Subjective Experience",
+  "description": "Intracranial EEG (iEEG) recordings from human patients, collected to link electrical stimulation of primary visual cortex (V1) with the size of the affected cortical area, neuronal responses, and subjective visual experience (phosphenes). The dataset is BIDS-formatted and derived from the original OSF deposit accompanying the Neuron publication by Winawer and Parvizi (2016). Patients provided informed consent, and the study was approved by the Stanford University Institutional Review Board.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
-    "Original Dataset Authors (see SourceDatasets)": {}
+    "Original Dataset Authors (see SourceDatasets)": {},
+    "Jonathan Winawer": {
+      "orcid": "0000-0001-7475-5586",
+      "affiliations": [
+        {
+          "name": "New York University",
+          "identifier": "https://ror.org/0190ak572",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Josef Parvizi": {}
   },
+  "keywords": [
+    {
+      "term": "iEEG"
+    },
+    {
+      "term": "intracranial EEG"
+    },
+    {
+      "term": "electrical stimulation"
+    },
+    {
+      "term": "Primary Visual Cortex",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "V1"
+    },
+    {
+      "term": "phosphenes"
+    },
+    {
+      "term": "Visual Perception",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Electrocorticography",
+      "subject_scheme": "MeSH"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.17605/osf.io/pz42u",
@@ -26,14 +70,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Linking Electrical Stimulation of Human Primary Visual Cortex, Size of Affected Cortical Area, Neuronal Responses, and Subjective Experience",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "iEEG Dataset",
   "modalities": [
     "ieeg"
   ],
-  "resource_type_specific": "iEEG Dataset",
   "sizes": [
     "10.08 MB (27 files)"
   ],
@@ -45,38 +86,5 @@
     ".vmrk",
     ".yml"
   ],
-  "description": "Intracranial EEG (iEEG) dataset linking electrical stimulation of human primary visual cortex (V1) with the size of the affected cortical area, neuronal responses, and subjective visual experience. The dataset is a BIDS-formatted version of the original OSF deposit (10.17605/osf.io/pz42u) accompanying Winawer and Parvizi (2016), Neuron 92(6):1213-1219, prepared for open release on NEMAR. Data are stored as BrainVision files (.eeg/.vhdr/.vmrk) with BIDS sidecar JSON and TSV files. Participants provided informed consent under a Stanford University IRB-approved protocol.",
-  "keywords": [
-    {
-      "term": "iEEG"
-    },
-    {
-      "term": "intracranial EEG"
-    },
-    {
-      "term": "electrical stimulation"
-    },
-    {
-      "term": "Primary Visual Cortex",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000087642"
-    },
-    {
-      "term": "phosphenes"
-    },
-    {
-      "term": "Visual Perception",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014796"
-    },
-    {
-      "term": "Electrocorticography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D000069280"
-    },
-    {
-      "term": "epilepsy"
-    }
-  ],
-  "source_hash": "22a2ca809e3be05d7bc4c8bd03942d7a7ea5c28e00aa516cfc94f248354224f7"
+  "source_hash": "cc3a80299d73a303dd8609a1142374721597a4ff415ac9b81323c455a496aa71"
 }
