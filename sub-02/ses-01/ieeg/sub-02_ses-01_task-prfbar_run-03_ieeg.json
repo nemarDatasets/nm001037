@@ -5,10 +5,13 @@
   "SoftwareFilters": "n/a",
   "iEEGReference": "common average",
   "RecordingDuration": 96.192,
-  "RecordingType": "continuous",
+  "RecordingType": "epoched",
   "EEGChannelCount": 0,
   "ECOGChannelCount": 1,
   "SEEGChannelCount": 0,
   "DBSChannelCount": 0,
-  "MiscChannelCount": 0
+  "MiscChannelCount": 0,
+  "EpochLength": 1.002,
+  "Manufacturer": "Tucker Davis Technologies",
+  "TaskDescription": "Population receptive field (pRF) mapping with moving bar stimuli; this file holds the epochs of one run stored back to back (96 epochs), not a continuous recording. events.tsv marks each epoch."
 }

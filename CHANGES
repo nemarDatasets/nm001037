@@ -1,2 +1,5 @@
 1.0.0 2026-11-27
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+  - 2026-11-28: DatasetType set to derivative with GeneratedBy: the source data are common-average re-referenced epochs.
+  - 2026-11-28: RecordingType corrected from continuous to epoched with EpochLength (13 sidecars); Manufacturer from the paper.
+  - 2026-11-28: README rewritten from the source record and paper.

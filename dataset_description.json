@@ -1,7 +1,7 @@
 {
   "Name": "Linking Electrical Stimulation of Human Primary Visual Cortex, Size of Affected Cortical Area, Neuronal Responses, and Subjective Experience",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Authors": [
     "Jonathan Winawer",
@@ -14,12 +14,22 @@
   ],
   "Version": "1.0.0",
   "EthicsApprovals": [
-    "Patients signed informed consent for participation in our study, which was approved by the Stanford University Institutional Review Board. (pmc_html:PMC5182175 (doi:10.1016/j.neuron.2016.11.008))"
+    "Patients signed informed consent for participation in our study, which was approved by the Stanford University Institutional Review Board."
   ],
   "SourceDatasets": [
     {
       "URL": "https://osf.io/pz42u/",
       "DOI": "doi:10.17605/osf.io/pz42u"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "Source authors' preprocessing (Winawer & Parvizi, Neuron 2016)",
+      "Description": "Signals recorded with a 128-channel Tucker Davis Technologies system; off-line re-referenced to the common average, excluding channels with large artifacts or epileptic activity; cut into epochs and released as prfDataEpoched_site*.mat."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Conversion of the source files to BrainVision (IEEE float32) with BIDS sidecars; no filtering, re-referencing or resampling was applied in this step."
     }
   ]
 }
