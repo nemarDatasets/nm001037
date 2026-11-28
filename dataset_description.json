@@ -4,7 +4,8 @@
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
-    "Original Dataset Authors (see SourceDatasets)"
+    "Jonathan Winawer",
+    "Josef Parvizi"
   ],
   "HowToAcknowledge": "Cite Winawer J, Parvizi J (2016). Linking Electrical Stimulation of Human Primary Visual Cortex, Size of Affected Cortical Area, Neuronal Responses, and Subjective Experience. Neuron 92(6):1213-1219, doi:10.1016/j.neuron.2016.11.008.",
   "ReferencesAndLinks": [
