@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Linking Electrical Stimulation of Human Primary Visual Cortex, Size of Affected Cortical Area, Neuronal Responses, and Subjective Experience",
-  "description": "Electrocorticography recordings from visual-cortex electrodes of four patients during population receptive field (pRF) visual field mapping, accompanying a study linking electrical stimulation of human primary visual cortex, the size of the affected cortical area, neuronal responses, and subjective experience. The data are derived: common-average re-referenced, epoched signals from the original authors, converted to BrainVision format with BIDS sidecars and electrode positions.",
+  "description": "Electrocorticography (ECoG) recordings from visual-cortex electrodes of four patients during population receptive field (pRF) visual field mapping, accompanying a study of electrical stimulation of human primary visual cortex. The derived dataset contains common-average re-referenced, epoched signals converted to BrainVision format with BIDS sidecars and electrode positions. Epochs are stored back to back for each run and are not continuous in time.",
+  "methods_description": "Signals were recorded with a 128-channel Tucker Davis Technologies system and re-referenced off-line to the common average, excluding channels with large artifacts or epileptic activity. The source authors cut the signals into epochs, which were converted to BrainVision float32 without filtering, re-referencing or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,7 +37,9 @@
       "term": "electrical stimulation"
     },
     {
-      "term": "phosphenes"
+      "term": "Visual Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014793"
     }
   ],
   "related_identifiers": [
@@ -72,11 +75,11 @@
   "formats": [
     ".eeg",
     ".json",
+    ".md",
     ".tsv",
     ".vhdr",
     ".vmrk",
     ".yml"
   ],
-  "methods_description": "Signals were recorded with a 128-channel Tucker Davis Technologies system and re-referenced off-line to the common average, excluding channels with large artifacts or epileptic activity. They were then cut into epochs. For this release, each run's epochs were written back to back in BrainVision format without filtering or resampling.",
-  "source_hash": "bbf41279c462f3d9098ed1986ae20830b386608f514c53c4e6fa566a42d6950f"
+  "source_hash": "ae7610762d54087e3d31c51c5d29a1bc788c31341ae6706fb890b60be8c601f3"
 }
