@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Linking Electrical Stimulation of Human Primary Visual Cortex, Size of Affected Cortical Area, Neuronal Responses, and Subjective Experience",
-  "description": "Electrocorticography (ECoG) recordings from visual-cortex electrodes of four patients during population receptive field (pRF) visual field mapping, accompanying a study of electrical stimulation of human primary visual cortex. The derived dataset contains common-average re-referenced, epoched signals converted to BrainVision format with BIDS sidecars and electrode positions. Epochs are stored back to back for each run and are not continuous in time.",
-  "methods_description": "Signals were recorded with a 128-channel Tucker Davis Technologies system and re-referenced off-line to the common average, excluding channels with large artifacts or epileptic activity. The source authors cut the signals into epochs, which were converted to BrainVision float32 without filtering, re-referencing or resampling.",
+  "description": "Electrocorticography (ECoG) recordings from visual-cortex electrodes of four patients during population receptive field (pRF) visual field mapping. The data accompany a study linking electrical stimulation of human primary visual cortex, the size of the affected cortical area, neuronal responses, and subjective experience. This derivative release contains common-average re-referenced, epoched signals converted to BrainVision format with BIDS sidecars.",
+  "methods_description": "Signals were recorded with a 128-channel Tucker Davis Technologies system and re-referenced off-line to the common average, excluding channels with large artifacts or epileptic activity. They were cut into epochs by the source authors. For this release the epochs were written to BrainVision format in their stored order, without filtering or resampling. Electrode positions come from the source files.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,10 +22,10 @@
   },
   "keywords": [
     {
-      "term": "electrocorticography"
+      "term": "ECoG"
     },
     {
-      "term": "ECoG"
+      "term": "electrocorticography"
     },
     {
       "term": "primary visual cortex"
@@ -81,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "ae7610762d54087e3d31c51c5d29a1bc788c31341ae6706fb890b60be8c601f3"
+  "source_hash": "385281ceabbe3ea00f3b1c4aeec0c5b8371ef9c55386e5be229b42b2e187cd30"
 }
